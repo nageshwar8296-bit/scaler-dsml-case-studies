@@ -173,8 +173,8 @@ All SQL queries are organized in the [`sql/`](./sql) folder:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/target-sql-analysis.git
-   cd target-sql-analysis
+   git clone https://github.com/nageshwar8296-bit/scaler-dsml-case-studies.git
+   cd scaler-dsml-case-studies/01-target-sql
    ```
 
 2. **Load the dataset** from the Google Drive link into your database
@@ -221,17 +221,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 🙏 Acknowledgments
-
-- **Scaler** for providing this comprehensive business case
-- **Target Corporation** dataset (simulated for educational purposes)
-
----
-
 <p align="center">
   <b>⭐ If you found this helpful, please star this repository! ⭐</b>
 </p>
-
----
-
-*Made with ❤️ by [Nageshwar](https://github.com/YOUR_USERNAME)*
