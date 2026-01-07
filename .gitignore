@@ -4,17 +4,40 @@
 # Python
 __pycache__/
 *.py[cod]
-*.ipynb_checkpoints/
+*.pyo
+*.pyd
 .ipynb_checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
 
 # OS files
 .DS_Store
+.DS_Store?
 Thumbs.db
 
 # IDE
 .vscode/
 .idea/
+*.swp
 
 # Environment
 .env
+.venv/
 venv/
+env/
+
+# Large data files (uncomment if needed)
+# *.csv
+# *.xlsx
+# *.parquet
+*.pkl
+*.pickle
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
